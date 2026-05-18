@@ -374,19 +374,268 @@ export function ScrollytellingShowcase() {
   ];
 
   return (
-    <div className="rounded-2xl border border-white/10 bg-[#080D18] p-5">
-      <div className="grid gap-4 md:grid-cols-4">
-        {story.map(([title, detail, Icon], index) => (
-          <article key={title as string} className="rounded-xl border border-white/10 bg-white/[0.04] p-5">
-            <div className="mb-10 flex items-center justify-between">
-              <Icon className="text-indigo-200" />
-              <span className="font-mono text-xs text-slate-600">0{index + 1}</span>
+    <div className="rounded-lg border border-white/10 bg-[#080D18] p-5">
+      <div className="scrolly-window">
+        <div className="scrolly-track">
+          {[...story, ...story].map(([title, detail, Icon], index) => (
+            <article key={`${title}-${index}`} className="scrolly-card">
+              <div className="flex items-center justify-between">
+                <span className="grid h-11 w-11 place-items-center rounded-lg border border-indigo-200/20 bg-indigo-300/10">
+                  <Icon className="text-indigo-200" size={20} />
+                </span>
+                <span className="font-mono text-xs text-slate-500">0{index % story.length + 1}</span>
+              </div>
+              <h3 className="mt-6 font-black text-white">{title as string}</h3>
+              <p className="mt-3 text-sm leading-6 text-slate-400">{detail as string}</p>
+              <CheckCircle2 className="mt-5 text-indigo-300" size={18} />
+            </article>
+          ))}
+        </div>
+      </div>
+    </div>
+  );
+}
+
+export function VerticalReelShowcase() {
+  const reelJobs = [...jobs, ...jobs.slice(0, 3)];
+
+  return (
+    <div className="rounded-lg border border-cyan-300/15 bg-[#07111D] p-5">
+      <div className="vertical-reel-window">
+        <div className="vertical-reel-track">
+          {[...reelJobs, ...reelJobs].map((job, index) => {
+            const company = companyById.get(job.companyId)!;
+            return (
+              <article key={`${job.title}-${index}`} className="vertical-reel-card">
+                <CompanyLogo name={company.name} logoUrl={company.logoUrl} />
+                <div className="min-w-0 flex-1">
+                  <div className="truncate text-lg font-black text-white">{job.title}</div>
+                  <div className="mt-1 text-sm text-slate-400">{company.name} · {job.city}</div>
+                  <div className="mt-3 flex flex-wrap gap-2">
+                    {job.tags.slice(0, 2).map(tag => <Pill key={tag} tone="cyan">{tag}</Pill>)}
+                  </div>
+                </div>
+                <Pill tone="slate">{job.level}</Pill>
+              </article>
+            );
+          })}
+        </div>
+      </div>
+    </div>
+  );
+}
+
+export function UpwardTickerShowcase() {
+  const tickerItems = [
+    ...updates,
+    { date: '2026-05-18', title: '新增岗位绑定', detail: '小米大模型岗位自动匹配到通用题库。' },
+    { date: '2026-05-18', title: 'DeepSeek 页面刷新', detail: '暖色主题与岗位标签已同步到真实站点。' },
+  ];
+
+  return (
+    <div className="rounded-lg border border-rose-300/15 bg-[#100A12] p-5">
+      <div className="upward-ticker">
+        <div className="upward-ticker-track">
+          {[...tickerItems, ...tickerItems].map((item, index) => (
+            <article key={`${item.title}-${index}`} className="upward-ticker-item">
+              <span className="grid h-10 w-10 shrink-0 place-items-center rounded-lg bg-rose-300/10 text-rose-100">
+                <CalendarClock size={17} />
+              </span>
+              <div>
+                <div className="text-xs font-semibold text-rose-200">{item.date}</div>
+                <h3 className="mt-1 font-black text-white">{item.title}</h3>
+                <p className="mt-1 text-sm text-slate-400">{item.detail}</p>
+              </div>
+            </article>
+          ))}
+        </div>
+      </div>
+    </div>
+  );
+}
+
+export function ThreeDRotatingCardsShowcase() {
+  return (
+    <div className="three-d-stage rounded-lg border border-purple-300/15 bg-[#0C0A18]">
+      <div className="three-d-ring">
+        {companies.map((company, index) => (
+          <article
+            key={company.id}
+            className="three-d-card"
+            style={{ transform: `rotateY(${index * (360 / companies.length)}deg) translateZ(170px)` }}
+          >
+            <CompanyLogo name={company.name} logoUrl={company.logoUrl} className="mb-5" />
+            <h3 className="text-xl font-black text-white">{company.name}</h3>
+            <p className="mt-2 text-sm text-slate-400">{company.focus.slice(0, 2).join(' · ')}</p>
+            <div className="mt-5 flex justify-between text-sm text-slate-300">
+              <span>{company.jobs} 岗位</span>
+              <span>{company.questions} 题</span>
             </div>
-            <h3 className="font-black text-white">{title as string}</h3>
-            <p className="mt-3 text-sm leading-6 text-slate-400">{detail as string}</p>
-            <CheckCircle2 className="mt-6 text-indigo-300" size={18} />
           </article>
         ))}
+      </div>
+      <div className="three-d-core">
+        <Sparkles size={22} />
+        Agent Jobs
+      </div>
+    </div>
+  );
+}
+
+export function CoverflowCarouselShowcase() {
+  return (
+    <div className="coverflow-stage rounded-lg border border-amber-300/15 bg-[#121008]">
+      <div className="coverflow-track">
+        {[...companies, ...companies].map((company, index) => (
+          <article key={`${company.id}-${index}`} className="coverflow-card">
+            <CompanyLogo name={company.name} logoUrl={company.logoUrl} className="mb-6" />
+            <div className="text-xs font-bold uppercase tracking-[0.16em] text-amber-200">Company page</div>
+            <h3 className="mt-2 text-2xl font-black text-white">{company.name}</h3>
+            <p className="mt-3 text-sm text-slate-400">{company.source}</p>
+            <div className="mt-6 flex flex-wrap gap-2">
+              {company.focus.slice(0, 3).map(focus => <Pill key={focus} tone="orange">{focus}</Pill>)}
+            </div>
+          </article>
+        ))}
+      </div>
+    </div>
+  );
+}
+
+export function ScrollSnapPanelsShowcase() {
+  const panels = [
+    ['公司', '先选择 DeepSeek、小米、华为等目标公司。', companies.length],
+    ['岗位', '只展示 Agent / 大模型高相关岗位。', jobs.length],
+    ['题库', '把岗位标签绑定到专项面试题。', totalQuestions],
+    ['路线', '从岗位要求生成练习路径。', 4],
+  ];
+
+  return (
+    <div className="rounded-lg border border-emerald-300/15 bg-[#07120F] p-5">
+      <div className="snap-panels">
+        {panels.map(([title, detail, value]) => (
+          <article key={title as string} className="snap-panel">
+            <div className="text-5xl font-black text-white">{value as number}</div>
+            <h3 className="mt-5 text-2xl font-black text-emerald-100">{title as string}</h3>
+            <p className="mt-3 max-w-xs text-sm leading-6 text-slate-400">{detail as string}</p>
+            <ArrowRight className="mt-8 text-emerald-200" />
+          </article>
+        ))}
+      </div>
+    </div>
+  );
+}
+
+export function ParallaxLayersShowcase() {
+  return (
+    <div className="parallax-scene rounded-lg border border-sky-300/15 bg-[#08111C]">
+      <div className="parallax-layer parallax-layer-back">
+        {companies.map((company, index) => (
+          <CompanyLogo key={company.id} name={company.name} logoUrl={company.logoUrl} className="h-12 w-24" style={{ opacity: 0.72 + index * 0.03 }} />
+        ))}
+      </div>
+      <div className="parallax-layer parallax-layer-mid">
+        {jobs.slice(0, 4).map(job => (
+          <div key={job.title} className="rounded-lg border border-white/10 bg-white/[0.07] px-4 py-3 text-sm font-bold text-white shadow-glow">
+            {job.title}
+          </div>
+        ))}
+      </div>
+      <div className="parallax-front">
+        <div className="font-mono text-xs uppercase tracking-[0.18em] text-sky-200">Parallax Homepage</div>
+        <h3 className="mt-3 text-4xl font-black text-white">岗位、题库、公司来源分层进入</h3>
+        <p className="mt-4 max-w-xl text-sm leading-7 text-slate-300">前景放主叙事，中景放岗位卡，背景放官方 logo，滚动时形成层次感。</p>
+      </div>
+    </div>
+  );
+}
+
+export function MorphingMetricsShowcase() {
+  return (
+    <div className="grid gap-4 rounded-lg border border-orange-300/15 bg-[#140B07] p-5 md:grid-cols-4">
+      {metrics.map((metric, index) => (
+        <article key={metric.label} className="morph-card" style={{ animationDelay: `${index * -1.4}s` }}>
+          <div className="text-4xl font-black text-white">{metric.value}</div>
+          <h3 className="mt-3 font-black text-orange-100">{metric.label}</h3>
+          <p className="mt-2 text-sm text-slate-400">{metric.note}</p>
+        </article>
+      ))}
+    </div>
+  );
+}
+
+export function TimelineConveyorShowcase() {
+  const conveyorItems = [...updates, ...updates];
+
+  return (
+    <div className="rounded-lg border border-pink-300/15 bg-[#130913] p-5">
+      <div className="conveyor-window">
+        <div className="conveyor-line" />
+        <div className="conveyor-track">
+          {conveyorItems.map((update, index) => (
+            <article key={`${update.title}-${index}`} className="conveyor-item">
+              <span className="conveyor-dot" />
+              <div className="text-xs font-semibold text-pink-200">{update.date}</div>
+              <h3 className="mt-1 font-black text-white">{update.title}</h3>
+              <p className="mt-2 text-sm text-slate-400">{update.detail}</p>
+            </article>
+          ))}
+        </div>
+      </div>
+    </div>
+  );
+}
+
+export function FlipCardGridShowcase() {
+  return (
+    <div className="grid gap-4 rounded-lg border border-teal-300/15 bg-[#071412] p-5 sm:grid-cols-2 lg:grid-cols-5">
+      {companies.map(company => (
+        <article key={company.id} className="flip-card">
+          <div className="flip-card-inner">
+            <div className="flip-card-face flip-card-front">
+              <CompanyLogo name={company.name} logoUrl={company.logoUrl} className="mb-5 h-12 w-24" />
+              <h3 className="font-black text-white">{company.name}</h3>
+            </div>
+            <div className="flip-card-face flip-card-back">
+              <div className="text-3xl font-black text-white">{company.jobs}</div>
+              <div className="mt-1 text-xs text-teal-100">Agent / LLM 岗位</div>
+              <p className="mt-4 text-xs leading-5 text-slate-300">{company.source}</p>
+            </div>
+          </div>
+        </article>
+      ))}
+    </div>
+  );
+}
+
+export function LogoOrbitShowcase() {
+  return (
+    <div className="orbit-stage rounded-lg border border-purple-300/15 bg-[#0E0A18]">
+      <div className="orbit-ring orbit-ring-one">
+        {companies.map((company, index) => (
+          <CompanyLogo
+            key={company.id}
+            name={company.name}
+            logoUrl={company.logoUrl}
+            className="orbit-logo"
+            style={{ transform: `rotate(${index * (360 / companies.length)}deg) translateX(170px) rotate(-${index * (360 / companies.length)}deg)` }}
+          />
+        ))}
+      </div>
+      <div className="orbit-ring orbit-ring-two">
+        {jobs.slice(0, 5).map((job, index) => (
+          <span
+            key={job.title}
+            className="orbit-pill"
+            style={{ transform: `rotate(${index * 72 + 28}deg) translateX(118px) rotate(-${index * 72 + 28}deg)` }}
+          >
+            {job.tags[0]}
+          </span>
+        ))}
+      </div>
+      <div className="orbit-center">
+        <Network size={24} />
+        <span>Agent<br />Interview</span>
       </div>
     </div>
   );

@@ -66,7 +66,7 @@ a {
 .theme-carousel {
   display: flex;
   width: max-content;
-  animation: marquee 80s linear infinite;
+  animation: marquee 120s linear infinite;
 }
 
 .job-marquee-row {
@@ -75,12 +75,384 @@ a {
 
 .theme-carousel {
   gap: 20px;
-  animation-duration: 58s;
+  animation-duration: 78s;
 }
 
 .marquee-mask:hover .job-marquee-row,
-.theme-carousel:hover {
+.theme-carousel:hover,
+.vertical-reel-window:hover .vertical-reel-track,
+.upward-ticker:hover .upward-ticker-track,
+.scrolly-window:hover .scrolly-track,
+.coverflow-stage:hover .coverflow-track,
+.conveyor-window:hover .conveyor-track,
+.three-d-stage:hover .three-d-ring,
+.orbit-stage:hover .orbit-ring {
   animation-play-state: paused;
+}
+
+.vertical-reel-window,
+.upward-ticker,
+.scrolly-window,
+.conveyor-window {
+  position: relative;
+  overflow: hidden;
+  min-height: 390px;
+  -webkit-mask-image: linear-gradient(180deg, transparent 0%, #000 10%, #000 90%, transparent 100%);
+  mask-image: linear-gradient(180deg, transparent 0%, #000 10%, #000 90%, transparent 100%);
+}
+
+.vertical-reel-track,
+.upward-ticker-track,
+.scrolly-track,
+.conveyor-track {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  width: 100%;
+}
+
+.vertical-reel-track {
+  animation: reelDown 56s linear infinite;
+}
+
+.vertical-reel-card {
+  display: flex;
+  min-height: 132px;
+  align-items: center;
+  gap: 16px;
+  border: 1px solid rgba(103, 232, 249, 0.16);
+  border-radius: 8px;
+  background: linear-gradient(135deg, rgba(8, 145, 178, 0.16), rgba(15, 23, 42, 0.86));
+  padding: 18px;
+}
+
+.upward-ticker-track {
+  animation: tickerUp 48s linear infinite;
+}
+
+.upward-ticker-item {
+  display: flex;
+  gap: 16px;
+  border: 1px solid rgba(251, 113, 133, 0.18);
+  border-radius: 8px;
+  background: rgba(255, 255, 255, 0.045);
+  padding: 18px;
+}
+
+.scrolly-window {
+  max-height: 430px;
+  overflow-y: auto;
+  scroll-snap-type: y mandatory;
+  scrollbar-width: thin;
+}
+
+.scrolly-track {
+  animation: tickerUp 64s linear infinite;
+}
+
+.scrolly-card {
+  min-height: 185px;
+  scroll-snap-align: start;
+  border: 1px solid rgba(199, 210, 254, 0.16);
+  border-radius: 8px;
+  background: linear-gradient(135deg, rgba(129, 140, 248, 0.12), rgba(15, 23, 42, 0.82));
+  padding: 20px;
+}
+
+.three-d-stage {
+  position: relative;
+  display: grid;
+  min-height: 460px;
+  place-items: center;
+  overflow: hidden;
+  perspective: 1100px;
+}
+
+.three-d-stage::before,
+.orbit-stage::before,
+.parallax-scene::before {
+  position: absolute;
+  inset: 0;
+  content: '';
+  background: radial-gradient(circle at 50% 50%, rgba(168, 85, 247, 0.18), transparent 48%);
+  pointer-events: none;
+}
+
+.three-d-ring {
+  position: relative;
+  width: 1px;
+  height: 1px;
+  transform-style: preserve-3d;
+  animation: rotateCards 36s linear infinite;
+}
+
+.three-d-card {
+  position: absolute;
+  left: -120px;
+  top: -84px;
+  width: 240px;
+  min-height: 168px;
+  backface-visibility: hidden;
+  border: 1px solid rgba(216, 180, 254, 0.22);
+  border-radius: 8px;
+  background: linear-gradient(135deg, rgba(88, 28, 135, 0.8), rgba(15, 23, 42, 0.92));
+  padding: 18px;
+  box-shadow: 0 18px 60px rgba(0, 0, 0, 0.28);
+}
+
+.three-d-core {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  transform: translate(-50%, -50%);
+  border: 1px solid rgba(216, 180, 254, 0.28);
+  border-radius: 999px;
+  background: rgba(15, 23, 42, 0.88);
+  padding: 12px 18px;
+  font-weight: 900;
+  color: #f5f3ff;
+}
+
+.coverflow-stage {
+  position: relative;
+  overflow: hidden;
+  min-height: 390px;
+  padding: 42px 0;
+  perspective: 900px;
+  -webkit-mask-image: linear-gradient(90deg, transparent 0%, #000 8%, #000 92%, transparent 100%);
+  mask-image: linear-gradient(90deg, transparent 0%, #000 8%, #000 92%, transparent 100%);
+}
+
+.coverflow-track {
+  display: flex;
+  width: max-content;
+  gap: 20px;
+  animation: marquee 76s linear infinite;
+}
+
+.coverflow-card {
+  width: 300px;
+  min-height: 292px;
+  transform: rotateY(-18deg) translateZ(0);
+  border: 1px solid rgba(252, 211, 77, 0.18);
+  border-radius: 8px;
+  background: linear-gradient(135deg, rgba(120, 53, 15, 0.52), rgba(15, 23, 42, 0.92));
+  padding: 22px;
+  box-shadow: 0 20px 70px rgba(0, 0, 0, 0.35);
+}
+
+.coverflow-card:nth-child(2n) {
+  transform: rotateY(18deg) translateY(18px);
+}
+
+.snap-panels {
+  display: flex;
+  max-height: 380px;
+  gap: 16px;
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  scrollbar-width: thin;
+}
+
+.snap-panel {
+  min-width: min(360px, 78vw);
+  scroll-snap-align: center;
+  border: 1px solid rgba(110, 231, 183, 0.18);
+  border-radius: 8px;
+  background: linear-gradient(135deg, rgba(6, 95, 70, 0.28), rgba(15, 23, 42, 0.9));
+  padding: 28px;
+  animation: panelFloat 8s ease-in-out infinite;
+}
+
+.snap-panel:nth-child(2n) {
+  animation-delay: -3s;
+}
+
+.parallax-scene {
+  position: relative;
+  min-height: 430px;
+  overflow: hidden;
+  padding: 42px;
+}
+
+.parallax-layer {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  pointer-events: none;
+}
+
+.parallax-layer-back {
+  gap: 36px;
+  opacity: 0.6;
+  transform: translateY(38px) scale(1.08);
+  animation: parallaxBack 18s ease-in-out infinite;
+}
+
+.parallax-layer-mid {
+  flex-wrap: wrap;
+  gap: 14px;
+  padding: 92px 48px 48px;
+  transform: translateY(18px);
+  animation: parallaxMid 12s ease-in-out infinite;
+}
+
+.parallax-front {
+  position: relative;
+  z-index: 2;
+  max-width: 620px;
+  margin-top: 180px;
+}
+
+.morph-card {
+  min-height: 178px;
+  border: 1px solid rgba(251, 146, 60, 0.18);
+  border-radius: 30% 8px 28% 8px;
+  background: linear-gradient(135deg, rgba(234, 88, 12, 0.22), rgba(15, 23, 42, 0.88));
+  padding: 24px;
+  animation: morphCard 10s ease-in-out infinite;
+}
+
+.conveyor-window {
+  min-height: 420px;
+}
+
+.conveyor-line {
+  position: absolute;
+  left: 28px;
+  top: 0;
+  bottom: 0;
+  width: 1px;
+  background: linear-gradient(transparent, rgba(244, 114, 182, 0.62), transparent);
+}
+
+.conveyor-track {
+  padding-left: 52px;
+  animation: tickerUp 58s linear infinite;
+}
+
+.conveyor-item {
+  position: relative;
+  border: 1px solid rgba(244, 114, 182, 0.16);
+  border-radius: 8px;
+  background: rgba(255, 255, 255, 0.045);
+  padding: 18px;
+}
+
+.conveyor-dot {
+  position: absolute;
+  left: -34px;
+  top: 24px;
+  width: 14px;
+  height: 14px;
+  border: 3px solid #f9a8d4;
+  border-radius: 999px;
+  background: #130913;
+}
+
+.flip-card {
+  min-height: 210px;
+  perspective: 900px;
+}
+
+.flip-card-inner {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  min-height: 210px;
+  transition: transform 0.75s ease;
+  transform-style: preserve-3d;
+  animation: flipPeek 12s ease-in-out infinite;
+}
+
+.flip-card:hover .flip-card-inner {
+  transform: rotateY(180deg);
+}
+
+.flip-card-face {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  backface-visibility: hidden;
+  border: 1px solid rgba(94, 234, 212, 0.18);
+  border-radius: 8px;
+  background: linear-gradient(135deg, rgba(15, 118, 110, 0.2), rgba(15, 23, 42, 0.92));
+  padding: 18px;
+}
+
+.flip-card-back {
+  transform: rotateY(180deg);
+  background: linear-gradient(135deg, rgba(20, 184, 166, 0.24), rgba(15, 23, 42, 0.94));
+}
+
+.orbit-stage {
+  position: relative;
+  display: grid;
+  min-height: 460px;
+  place-items: center;
+  overflow: hidden;
+}
+
+.orbit-ring {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  width: 1px;
+  height: 1px;
+  transform-origin: center;
+}
+
+.orbit-ring-one {
+  animation: orbitSpin 42s linear infinite;
+}
+
+.orbit-ring-two {
+  animation: orbitSpin 30s linear infinite reverse;
+}
+
+.orbit-logo,
+.orbit-pill {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  margin-left: -48px;
+  margin-top: -24px;
+}
+
+.orbit-pill {
+  min-width: 76px;
+  margin-left: -38px;
+  margin-top: -15px;
+  border: 1px solid rgba(216, 180, 254, 0.22);
+  border-radius: 999px;
+  background: rgba(88, 28, 135, 0.4);
+  padding: 7px 12px;
+  text-align: center;
+  font-size: 12px;
+  font-weight: 800;
+  color: #f3e8ff;
+}
+
+.orbit-center {
+  position: relative;
+  z-index: 2;
+  display: grid;
+  width: 150px;
+  height: 150px;
+  place-items: center;
+  border: 1px solid rgba(216, 180, 254, 0.3);
+  border-radius: 999px;
+  background: radial-gradient(circle, rgba(168, 85, 247, 0.28), rgba(15, 23, 42, 0.92));
+  text-align: center;
+  font-weight: 900;
+  color: #faf5ff;
 }
 
 @keyframes marquee {
@@ -92,8 +464,115 @@ a {
   }
 }
 
+@keyframes reelDown {
+  from {
+    transform: translateY(-50%);
+  }
+  to {
+    transform: translateY(0);
+  }
+}
+
+@keyframes tickerUp {
+  from {
+    transform: translateY(0);
+  }
+  to {
+    transform: translateY(-50%);
+  }
+}
+
+@keyframes rotateCards {
+  from {
+    transform: rotateY(0deg);
+  }
+  to {
+    transform: rotateY(-360deg);
+  }
+}
+
+@keyframes panelFloat {
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-10px);
+  }
+}
+
+@keyframes parallaxBack {
+  0%,
+  100% {
+    transform: translateY(38px) scale(1.08);
+  }
+  50% {
+    transform: translateY(8px) scale(1.12);
+  }
+}
+
+@keyframes parallaxMid {
+  0%,
+  100% {
+    transform: translateY(18px);
+  }
+  50% {
+    transform: translateY(-18px);
+  }
+}
+
+@keyframes morphCard {
+  0%,
+  100% {
+    border-radius: 30% 8px 28% 8px;
+    transform: translateY(0);
+  }
+  50% {
+    border-radius: 8px 32% 8px 30%;
+    transform: translateY(-8px);
+  }
+}
+
+@keyframes flipPeek {
+  0%,
+  72%,
+  100% {
+    transform: rotateY(0deg);
+  }
+  82%,
+  92% {
+    transform: rotateY(180deg);
+  }
+}
+
+@keyframes orbitSpin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
 @media (max-width: 720px) {
   .job-marquee-row {
-    animation-duration: 96s;
+    animation-duration: 128s;
+  }
+
+  .three-d-card {
+    left: -96px;
+    width: 192px;
+  }
+
+  .parallax-scene {
+    padding: 28px;
+  }
+
+  .parallax-front {
+    margin-top: 210px;
+  }
+
+  .orbit-logo {
+    transform: translateX(120px);
   }
 }

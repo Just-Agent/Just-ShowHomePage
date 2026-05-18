@@ -13,16 +13,26 @@ import {
   CompanyJobMarquee,
   CompanyWallShowcase,
   ComparisonTableShowcase,
+  CoverflowCarouselShowcase,
+  FlipCardGridShowcase,
   JobBoardPreviewShowcase,
   LocationDistributionShowcase,
+  LogoOrbitShowcase,
+  MorphingMetricsShowcase,
+  ParallaxLayersShowcase,
   RadarMatrixShowcase,
   ScrollytellingShowcase,
+  ScrollSnapPanelsShowcase,
   SearchFirstShowcase,
   SkillGraphShowcase,
   SpotlightCardsShowcase,
   StackedCardsShowcase,
   ThemePreviewCarousel,
+  ThreeDRotatingCardsShowcase,
+  TimelineConveyorShowcase,
   TimelineFeedShowcase,
+  UpwardTickerShowcase,
+  VerticalReelShowcase,
 } from './components/showcases/ShowcaseBlocks';
 import { ShowcaseFrame } from './components/ShowcaseFrame';
 import { companies, metrics, showcaseItems } from './data/showcaseData';
@@ -44,6 +54,16 @@ const liveLinks: Record<string, string> = {
   'location-distribution': `${AGENT_SITE}#/xiaomi`,
   'stacked-cards': AGENT_SITE,
   scrollytelling: AGENT_SITE,
+  'vertical-reel': AGENT_SITE,
+  'upward-ticker': AGENT_SITE,
+  'three-d-rotating-cards': AGENT_SITE,
+  'coverflow-carousel': `${AGENT_SITE}#/deepseek`,
+  'scroll-snap-panels': AGENT_SITE,
+  'parallax-layers': AGENT_SITE,
+  'morphing-metrics': AGENT_SITE,
+  'timeline-conveyor': AGENT_SITE,
+  'flip-card-grid': AGENT_SITE,
+  'logo-orbit': AGENT_SITE,
 };
 
 const showcaseComponents: Record<string, () => ReactElement> = {
@@ -61,6 +81,16 @@ const showcaseComponents: Record<string, () => ReactElement> = {
   'location-distribution': LocationDistributionShowcase,
   'stacked-cards': StackedCardsShowcase,
   scrollytelling: ScrollytellingShowcase,
+  'vertical-reel': VerticalReelShowcase,
+  'upward-ticker': UpwardTickerShowcase,
+  'three-d-rotating-cards': ThreeDRotatingCardsShowcase,
+  'coverflow-carousel': CoverflowCarouselShowcase,
+  'scroll-snap-panels': ScrollSnapPanelsShowcase,
+  'parallax-layers': ParallaxLayersShowcase,
+  'morphing-metrics': MorphingMetricsShowcase,
+  'timeline-conveyor': TimelineConveyorShowcase,
+  'flip-card-grid': FlipCardGridShowcase,
+  'logo-orbit': LogoOrbitShowcase,
 };
 
 function App() {
@@ -77,7 +107,7 @@ function App() {
               展示目录
             </a>
             <a href="#theme-carousel" className="text-sm font-semibold text-slate-400 hover:text-cyan-200">
-              14 patterns
+              24 patterns
             </a>
             <a
               href={AGENT_SITE}
@@ -101,12 +131,12 @@ function App() {
                 Homepage Showcase Design / 首页展示设计
               </div>
               <h1 className="font-display text-5xl font-black leading-tight text-white md:text-7xl">
-                14 种首页展示方式，
+                24 种首页展示方式，
                 <br />
-                都用真实岗位站来演示。
+                包含更多动态与 3D 展示。
               </h1>
               <p className="mt-6 max-w-2xl text-lg leading-8 text-slate-300">
-                这是一个独立的 HomePage UI 设计画廊。每个模块展示一种首页信息组织方式，并提供跳转到
+                这是一个独立的 HomePage UI 设计画廊。每个模块展示一种首页信息组织方式，新增上滑、下滑、3D、视差、吸附滚动等动态模式，并提供跳转到
                 Agent-Job-Interview 真实 GitHub Pages 场景的入口。
               </p>
               <div className="mt-8 flex flex-wrap gap-3">
@@ -201,7 +231,7 @@ function App() {
           {showcaseItems.map((item, index) => {
             const Demo = showcaseComponents[item.id];
             return (
-              <ShowcaseFrame key={item.id} item={item} index={index}>
+              <ShowcaseFrame key={item.id} item={item} index={index} total={showcaseItems.length}>
                 <Demo />
                 <div className="mt-4 flex flex-wrap items-center justify-between gap-3 rounded-lg border border-white/10 bg-white/[0.04] p-4">
                   <div className="text-sm text-slate-300">
