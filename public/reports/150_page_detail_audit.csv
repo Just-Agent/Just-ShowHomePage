@@ -1,0 +1,151 @@
+id,name,url,family,pattern,motion,detail_pass,source_callout,mobile_dock,recommended_use
+1,Apple,https://www.apple.com/,orbit,cinematic product canvas,scroll reveal + orbit rings + floating nodes,yes,yes,yes,hero candidate
+2,Microsoft,https://www.microsoft.com/,mesh,multi-product enterprise grid,cursor glow + animated mesh backdrop,yes,yes,yes,style reference
+3,Google,https://www.google.com/,bento,minimal search/action center,staggered reveal + animated counters,yes,yes,yes,style reference
+4,Meta,https://about.meta.com/,console,immersive story panel,typing terminal + code cards,yes,yes,yes,component reference
+5,Amazon,https://www.amazon.com/,poster,high-density shopping gateway,oversized typography + marquee,yes,yes,yes,style reference
+6,Tesla,https://www.tesla.com/,search,full-screen cinematic product stack,prompt input + rotating suggestions,yes,yes,yes,component reference
+7,NVIDIA,https://www.nvidia.com/,dashboard,black-green AI keynote stage,tilt cards + progress meters,yes,yes,yes,component reference
+8,OpenAI,https://openai.com/,network,research editorial portal,node pulses + connector lines,yes,yes,yes,component reference
+9,Anthropic,https://www.anthropic.com/,commerce,warm editorial intelligence,product tiles + checkout motion,yes,yes,yes,style reference
+10,Stripe,https://stripe.com/,editorial,gradient infrastructure mesh,reading progress + section reveals,yes,yes,yes,hero candidate
+11,Shopify,https://www.shopify.com/,orbit,merchant success stage,scroll reveal + orbit rings + floating nodes,yes,yes,yes,style reference
+12,GitHub,https://github.com/,mesh,developer lifecycle universe,cursor glow + animated mesh backdrop,yes,yes,yes,hero candidate
+13,Vercel,https://vercel.com/,bento,black-white AI cloud launchpad,staggered reveal + animated counters,yes,yes,yes,hero candidate
+14,Linear,https://linear.app/,console,precision dark product demo,typing terminal + code cards,yes,yes,yes,hero candidate
+15,Figma,https://www.figma.com/,poster,collaborative canvas playground,oversized typography + marquee,yes,yes,yes,style reference
+16,Framer,https://www.framer.com/,search,animated site gallery,prompt input + rotating suggestions,yes,yes,yes,component reference
+17,Webflow,https://www.webflow.com/,dashboard,visual builder platform wall,tilt cards + progress meters,yes,yes,yes,component reference
+18,Airbnb,https://www.airbnb.com/,network,experience/search discovery,node pulses + connector lines,yes,yes,yes,component reference
+19,Uber,https://www.uber.com/,commerce,split human-service hero,product tiles + checkout motion,yes,yes,yes,style reference
+20,Spotify,https://www.spotify.com/,editorial,bold audio culture poster,reading progress + section reveals,yes,yes,yes,style reference
+21,Netflix,https://www.netflix.com/,orbit,cinematic content wall,scroll reveal + orbit rings + floating nodes,yes,yes,yes,style reference
+22,Adobe,https://www.adobe.com/,mesh,creative suite collage,cursor glow + animated mesh backdrop,yes,yes,yes,style reference
+23,Salesforce,https://www.salesforce.com/,bento,agentic CRM cloud stage,staggered reveal + animated counters,yes,yes,yes,style reference
+24,Oracle,https://www.oracle.com/,console,enterprise platform grid,typing terminal + code cards,yes,yes,yes,component reference
+25,IBM,https://www.ibm.com/,poster,consulting + AI authority,oversized typography + marquee,yes,yes,yes,style reference
+26,Cloudflare,https://www.cloudflare.com/,search,agent-era security network,prompt input + rotating suggestions,yes,yes,yes,hero candidate
+27,Slack,https://slack.com/,dashboard,people + AI collaboration,tilt cards + progress meters,yes,yes,yes,component reference
+28,Asana,https://asana.com/,network,project clarity dashboard,node pulses + connector lines,yes,yes,yes,component reference
+29,Atlassian,https://www.atlassian.com/,commerce,product ecosystem launcher,product tiles + checkout motion,yes,yes,yes,style reference
+30,Dropbox,https://www.dropbox.com/,editorial,file collaboration gallery,reading progress + section reveals,yes,yes,yes,style reference
+31,Canva,https://www.canva.com/,orbit,template universe,scroll reveal + orbit rings + floating nodes,yes,yes,yes,style reference
+32,Duolingo,https://www.duolingo.com/,mesh,playful learning mascot stage,cursor glow + animated mesh backdrop,yes,yes,yes,style reference
+33,Roblox,https://www.roblox.com/,bento,creator-world portal,staggered reveal + animated counters,yes,yes,yes,style reference
+34,Discord,https://discord.com/,console,playful community motion,typing terminal + code cards,yes,yes,yes,component reference
+35,Zoom,https://www.zoom.com/,poster,unified communications hub,oversized typography + marquee,yes,yes,yes,style reference
+36,MongoDB,https://www.mongodb.com/,search,developer data platform,prompt input + rotating suggestions,yes,yes,yes,component reference
+37,Databricks,https://www.databricks.com/,dashboard,lakehouse intelligence console,tilt cards + progress meters,yes,yes,yes,component reference
+38,Snowflake,https://www.snowflake.com/,network,data cloud landscape,node pulses + connector lines,yes,yes,yes,component reference
+39,Palantir,https://www.palantir.com/,commerce,mission command platform,product tiles + checkout motion,yes,yes,yes,style reference
+40,Datadog,https://www.datadoghq.com/,editorial,monitoring command center,reading progress + section reveals,yes,yes,yes,style reference
+41,Elastic,https://www.elastic.co/,orbit,search intelligence surface,scroll reveal + orbit rings + floating nodes,yes,yes,yes,style reference
+42,Docker,https://www.docker.com/,mesh,container workflow lane,cursor glow + animated mesh backdrop,yes,yes,yes,style reference
+43,DigitalOcean,https://www.digitalocean.com/,bento,startup cloud launchpad,staggered reveal + animated counters,yes,yes,yes,style reference
+44,Railway,https://www.railway.com/,console,deployment railway timeline,typing terminal + code cards,yes,yes,yes,component reference
+45,Supabase,https://supabase.com/,poster,backend primitives grid,oversized typography + marquee,yes,yes,yes,style reference
+46,PlanetScale,https://planetscale.com/,search,database scale runway,prompt input + rotating suggestions,yes,yes,yes,component reference
+47,Postman,https://www.postman.com/,dashboard,API collaboration cockpit,tilt cards + progress meters,yes,yes,yes,component reference
+48,Sentry,https://sentry.io/,network,debugging observatory,node pulses + connector lines,yes,yes,yes,component reference
+49,Twilio,https://www.twilio.com/,commerce,programmable communication grid,product tiles + checkout motion,yes,yes,yes,style reference
+50,Zapier,https://zapier.com/,editorial,automation flow canvas,reading progress + section reveals,yes,yes,yes,style reference
+51,Intercom,https://www.intercom.com/,orbit,AI support agent desk,scroll reveal + orbit rings + floating nodes,yes,yes,yes,style reference
+52,HubSpot,https://www.hubspot.com/,mesh,growth platform dashboard,cursor glow + animated mesh backdrop,yes,yes,yes,style reference
+53,Mailchimp,https://mailchimp.com/,bento,brand campaign studio,staggered reveal + animated counters,yes,yes,yes,style reference
+54,Wix,https://www.wix.com/,console,AI website builder stage,typing terminal + code cards,yes,yes,yes,component reference
+55,Squarespace,https://www.squarespace.com/,poster,premium portfolio showroom,oversized typography + marquee,yes,yes,yes,style reference
+56,WordPress.com,https://wordpress.com/,search,publishing operating system,prompt input + rotating suggestions,yes,yes,yes,component reference
+57,Notion,https://www.notion.com/,dashboard,all-in-one workspace canvas,tilt cards + progress meters,yes,yes,yes,hero candidate
+58,Miro,https://miro.com/,network,AI innovation canvas,node pulses + connector lines,yes,yes,yes,component reference
+59,monday.com,https://monday.com/,commerce,color-coded work OS,product tiles + checkout motion,yes,yes,yes,style reference
+60,Airtable,https://www.airtable.com/,editorial,connected workflow database,reading progress + section reveals,yes,yes,yes,style reference
+61,Coda,https://coda.io/,orbit,doc-as-app workspace,scroll reveal + orbit rings + floating nodes,yes,yes,yes,style reference
+62,ClickUp,https://clickup.com/,mesh,all-in-one productivity command center,cursor glow + animated mesh backdrop,yes,yes,yes,style reference
+63,Trello,https://trello.com/,bento,visual board-first productivity,staggered reveal + animated counters,yes,yes,yes,style reference
+64,Basecamp,https://basecamp.com/,console,calm productivity manifesto,typing terminal + code cards,yes,yes,yes,component reference
+65,Todoist,https://todoist.com/,poster,minimal task capture flow,oversized typography + marquee,yes,yes,yes,style reference
+66,Calendly,https://calendly.com/,search,calendar automation hero,prompt input + rotating suggestions,yes,yes,yes,component reference
+67,Loom,https://www.loom.com/,dashboard,video-first collaboration stage,tilt cards + progress meters,yes,yes,yes,component reference
+68,Typeform,https://www.typeform.com/,network,conversational form experience,node pulses + connector lines,yes,yes,yes,component reference
+69,Grammarly,https://www.grammarly.com/,commerce,AI writing assistant surface,product tiles + checkout motion,yes,yes,yes,style reference
+70,Mistral AI,https://mistral.ai/,editorial,sovereign AI model platform,reading progress + section reveals,yes,yes,yes,style reference
+71,Perplexity,https://www.perplexity.ai/,orbit,answer engine search-first homepage,scroll reveal + orbit rings + floating nodes,yes,yes,yes,hero candidate
+72,Cohere,https://cohere.com/,mesh,enterprise AI platform portal,cursor glow + animated mesh backdrop,yes,yes,yes,style reference
+73,Hugging Face,https://huggingface.co/,bento,model community marketplace,staggered reveal + animated counters,yes,yes,yes,style reference
+74,Replicate,https://replicate.com/,console,API model playground,typing terminal + code cards,yes,yes,yes,component reference
+75,Cursor,https://www.cursor.com/,poster,AI-native editor hero,oversized typography + marquee,yes,yes,yes,hero candidate
+76,Replit,https://replit.com/,search,browser IDE creation surface,prompt input + rotating suggestions,yes,yes,yes,component reference
+77,CodeSandbox,https://codesandbox.io/,dashboard,sandboxed prototyping dashboard,tilt cards + progress meters,yes,yes,yes,component reference
+78,StackBlitz,https://stackblitz.com/,network,instant web development console,node pulses + connector lines,yes,yes,yes,component reference
+79,Netlify,https://www.netlify.com/,commerce,composable web deployment hub,product tiles + checkout motion,yes,yes,yes,style reference
+80,Render,https://render.com/,editorial,simple cloud service launcher,reading progress + section reveals,yes,yes,yes,style reference
+81,Fly.io,https://fly.io/,orbit,global app deployment map,scroll reveal + orbit rings + floating nodes,yes,yes,yes,style reference
+82,Heroku,https://www.heroku.com/,mesh,classic app platform flow,cursor glow + animated mesh backdrop,yes,yes,yes,style reference
+83,AWS,https://aws.amazon.com/,bento,enterprise cloud service universe,staggered reveal + animated counters,yes,yes,yes,hero candidate
+84,Microsoft Azure,https://azure.microsoft.com/,console,AI cloud solution matrix,typing terminal + code cards,yes,yes,yes,component reference
+85,Google Cloud,https://cloud.google.com/,poster,data + AI cloud launchpad,oversized typography + marquee,yes,yes,yes,style reference
+86,Kubernetes,https://kubernetes.io/,search,open-source technical portal,prompt input + rotating suggestions,yes,yes,yes,component reference
+87,HashiCorp,https://www.hashicorp.com/,dashboard,infrastructure lifecycle operating model,tilt cards + progress meters,yes,yes,yes,component reference
+88,GitLab,https://about.gitlab.com/,network,single application DevSecOps flow,node pulses + connector lines,yes,yes,yes,component reference
+89,Bitbucket,https://bitbucket.org/,commerce,code collaboration + CI hub,product tiles + checkout motion,yes,yes,yes,style reference
+90,1Password,https://1password.com/,editorial,trust-first security product hero,reading progress + section reveals,yes,yes,yes,hero candidate
+91,Okta,https://www.okta.com/,orbit,identity cloud authority,scroll reveal + orbit rings + floating nodes,yes,yes,yes,style reference
+92,Auth0,https://auth0.com/,mesh,developer identity building blocks,cursor glow + animated mesh backdrop,yes,yes,yes,style reference
+93,Clerk,https://clerk.com/,bento,drop-in auth component showcase,staggered reveal + animated counters,yes,yes,yes,style reference
+94,Vanta,https://www.vanta.com/,console,compliance dashboard hero,typing terminal + code cards,yes,yes,yes,component reference
+95,Wiz,https://www.wiz.io/,poster,cloud security graph command center,oversized typography + marquee,yes,yes,yes,style reference
+96,CrowdStrike,https://www.crowdstrike.com/,search,threat intelligence command stage,prompt input + rotating suggestions,yes,yes,yes,component reference
+97,Palo Alto Networks,https://www.paloaltonetworks.com/,dashboard,platform security authority,tilt cards + progress meters,yes,yes,yes,component reference
+98,Snyk,https://snyk.io/,network,developer-first security workflow,node pulses + connector lines,yes,yes,yes,component reference
+99,Semgrep,https://semgrep.dev/,commerce,static analysis developer surface,product tiles + checkout motion,yes,yes,yes,style reference
+100,Confluent,https://www.confluent.io/,editorial,real-time data stream platform,reading progress + section reveals,yes,yes,yes,style reference
+101,Redis,https://redis.io/,orbit,fast data layer hero,scroll reveal + orbit rings + floating nodes,yes,yes,yes,style reference
+102,Neo4j,https://neo4j.com/,mesh,knowledge graph visual stage,cursor glow + animated mesh backdrop,yes,yes,yes,style reference
+103,Pinecone,https://www.pinecone.io/,bento,vector search infrastructure,staggered reveal + animated counters,yes,yes,yes,hero candidate
+104,Weaviate,https://weaviate.io/,console,AI-native database explorer,typing terminal + code cards,yes,yes,yes,component reference
+105,Zilliz,https://zilliz.com/,poster,managed vector database platform,oversized typography + marquee,yes,yes,yes,style reference
+106,Qdrant,https://qdrant.tech/,search,high-performance vector search,prompt input + rotating suggestions,yes,yes,yes,component reference
+107,Algolia,https://www.algolia.com/,dashboard,search and discovery command center,tilt cards + progress meters,yes,yes,yes,component reference
+108,Vectara,https://www.vectara.com/,network,enterprise RAG answer surface,node pulses + connector lines,yes,yes,yes,component reference
+109,Runway,https://runwayml.com/,commerce,creative AI video studio,product tiles + checkout motion,yes,yes,yes,style reference
+110,ElevenLabs,https://elevenlabs.io/,editorial,voice AI audio studio,reading progress + section reveals,yes,yes,yes,style reference
+111,Synthesia,https://www.synthesia.io/,orbit,business video generation stage,scroll reveal + orbit rings + floating nodes,yes,yes,yes,style reference
+112,Midjourney,https://www.midjourney.com/,mesh,visual imagination gallery,cursor glow + animated mesh backdrop,yes,yes,yes,style reference
+113,Leonardo AI,https://leonardo.ai/,bento,creative production dashboard,staggered reveal + animated counters,yes,yes,yes,style reference
+114,Descript,https://www.descript.com/,console,text-based media editor,typing terminal + code cards,yes,yes,yes,component reference
+115,Jasper,https://www.jasper.ai/,poster,brand AI marketing workspace,oversized typography + marquee,yes,yes,yes,style reference
+116,Character.AI,https://character.ai/,search,character conversation portal,prompt input + rotating suggestions,yes,yes,yes,component reference
+117,Glean,https://www.glean.com/,dashboard,workplace AI search homepage,tilt cards + progress meters,yes,yes,yes,hero candidate
+118,Harvey,https://www.harvey.ai/,network,professional AI assistant portal,node pulses + connector lines,yes,yes,yes,component reference
+119,Scale AI,https://scale.com/,commerce,AI data engine authority,product tiles + checkout motion,yes,yes,yes,style reference
+120,DeepL,https://www.deepl.com/,editorial,language intelligence workspace,reading progress + section reveals,yes,yes,yes,style reference
+121,PayPal,https://www.paypal.com/,orbit,consumer + merchant payment hub,scroll reveal + orbit rings + floating nodes,yes,yes,yes,style reference
+122,Square,https://squareup.com/,mesh,local business operating system,cursor glow + animated mesh backdrop,yes,yes,yes,style reference
+123,Wise,https://wise.com/,bento,transparent global money movement,staggered reveal + animated counters,yes,yes,yes,style reference
+124,Revolut,https://www.revolut.com/,console,super-app finance dashboard,typing terminal + code cards,yes,yes,yes,component reference
+125,Coinbase,https://www.coinbase.com/,poster,crypto finance gateway,oversized typography + marquee,yes,yes,yes,style reference
+126,Ramp,https://ramp.com/,search,finance automation command center,prompt input + rotating suggestions,yes,yes,yes,hero candidate
+127,Brex,https://www.brex.com/,dashboard,corporate finance OS,tilt cards + progress meters,yes,yes,yes,component reference
+128,Mercury,https://mercury.com/,network,startup banking dashboard,node pulses + connector lines,yes,yes,yes,component reference
+129,Zendesk,https://www.zendesk.com/,commerce,support platform command center,product tiles + checkout motion,yes,yes,yes,style reference
+130,ServiceNow,https://www.servicenow.com/,editorial,workflow automation platform,reading progress + section reveals,yes,yes,yes,style reference
+131,Workday,https://www.workday.com/,orbit,people + finance platform,scroll reveal + orbit rings + floating nodes,yes,yes,yes,style reference
+132,Rippling,https://www.rippling.com/,mesh,employee graph operating system,cursor glow + animated mesh backdrop,yes,yes,yes,style reference
+133,Deel,https://www.deel.com/,bento,global team operations portal,staggered reveal + animated counters,yes,yes,yes,style reference
+134,Remote,https://remote.com/,console,international hiring platform,typing terminal + code cards,yes,yes,yes,component reference
+135,DocuSign,https://www.docusign.com/,poster,agreement lifecycle platform,oversized typography + marquee,yes,yes,yes,style reference
+136,Dribbble,https://dribbble.com/,search,visual portfolio discovery wall,prompt input + rotating suggestions,yes,yes,yes,component reference
+137,Behance,https://www.behance.net/,dashboard,creative showcase gallery,tilt cards + progress meters,yes,yes,yes,component reference
+138,Pinterest,https://www.pinterest.com/,network,inspiration discovery feed,node pulses + connector lines,yes,yes,yes,component reference
+139,Coursera,https://www.coursera.org/,commerce,career learning marketplace,product tiles + checkout motion,yes,yes,yes,style reference
+140,Khan Academy,https://www.khanacademy.org/,editorial,mission-led learning portal,reading progress + section reveals,yes,yes,yes,style reference
+141,Udemy,https://www.udemy.com/,orbit,skills marketplace homepage,scroll reveal + orbit rings + floating nodes,yes,yes,yes,style reference
+142,YouTube,https://www.youtube.com/,mesh,content discovery homepage,cursor glow + animated mesh backdrop,yes,yes,yes,style reference
+143,TikTok,https://www.tiktok.com/,bento,vertical video culture portal,staggered reveal + animated counters,yes,yes,yes,style reference
+144,Reddit,https://www.reddit.com/,console,community conversation gateway,typing terminal + code cards,yes,yes,yes,component reference
+145,X,https://x.com/,poster,real-time conversation portal,oversized typography + marquee,yes,yes,yes,style reference
+146,LinkedIn,https://www.linkedin.com/,search,career network homepage,prompt input + rotating suggestions,yes,yes,yes,component reference
+147,Medium,https://medium.com/,dashboard,editorial publishing gateway,tilt cards + progress meters,yes,yes,yes,component reference
+148,Plaid,https://plaid.com/,network,fintech API infrastructure page,node pulses + connector lines,yes,yes,yes,component reference
+149,Segment,https://segment.com/,commerce,customer data routing hub,product tiles + checkout motion,yes,yes,yes,style reference
+150,Amplitude,https://amplitude.com/,editorial,product intelligence dashboard,reading progress + section reveals,yes,yes,yes,hero candidate

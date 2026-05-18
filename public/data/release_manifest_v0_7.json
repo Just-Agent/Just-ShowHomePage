@@ -1,0 +1,43 @@
+{
+  "name": "just-showhomepage-150-final-reviewed-release-pack",
+  "version": "0.7.1-final-reviewed",
+  "page_count": 150,
+  "generated_date": "2026-05-18",
+  "entrypoints": [
+    "src/index.html",
+    "designs/index.html"
+  ],
+  "reports": [
+    "reports/final_release_polish_v0_7_report.md",
+    "reports/github_pages_publish_guide.md",
+    "reports/final_release_checklist.md",
+    "reports/150_page_final_release_audit_v0_7.csv",
+    "reports/representative_10_pre_publish_review.md",
+    "reports/representative_10_pre_publish_review.csv",
+    "review/representative-10/index.html"
+  ],
+  "checks": [
+    "150 pages",
+    "source annotations",
+    "final release sections",
+    "SEO metadata",
+    "GitHub Pages helper files",
+    "clean shared JS runtime"
+  ],
+  "representative_review": {
+    "count": 10,
+    "status": "PASS",
+    "families": [
+      "orbit",
+      "mesh",
+      "bento",
+      "console",
+      "poster",
+      "search",
+      "dashboard",
+      "network",
+      "commerce",
+      "editorial"
+    ]
+  }
+}

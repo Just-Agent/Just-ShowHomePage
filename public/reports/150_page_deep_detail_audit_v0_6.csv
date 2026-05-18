@@ -1,0 +1,151 @@
+id,name,file,source_url,motion_family,v0_6_runtime_strip,v0_6_deep_polish,v0_6_page_flow,cmdk_global,recommended_use
+001,Apple,001-apple-cinematic-product-canvas.html,https://www.apple.com/,orbit,yes,yes,yes,yes,Use when you want cinematic product canvas with scroll reveal + orbit rings + floating nodes.
+002,Microsoft,002-microsoft-multi-product-enterprise-grid.html,https://www.microsoft.com/,mesh,yes,yes,yes,yes,Use when you want multi-product enterprise grid with cursor glow + animated mesh backdrop.
+003,Google,003-google-minimal-search-action-center.html,https://www.google.com/,bento,yes,yes,yes,yes,Use when you want minimal search/action center with staggered reveal + animated counters.
+004,Meta,004-meta-immersive-story-panel.html,https://about.meta.com/,console,yes,yes,yes,yes,Use when you want immersive story panel with typing terminal + code cards.
+005,Amazon,005-amazon-high-density-shopping-gateway.html,https://www.amazon.com/,poster,yes,yes,yes,yes,Use when you want high-density shopping gateway with oversized typography + marquee.
+006,Tesla,006-tesla-full-screen-cinematic-product-stack.html,https://www.tesla.com/,search,yes,yes,yes,yes,Use when you want full-screen cinematic product stack with prompt input + rotating suggestions.
+007,NVIDIA,007-nvidia-black-green-ai-keynote-stage.html,https://www.nvidia.com/,dashboard,yes,yes,yes,yes,Use when you want black-green AI keynote stage with tilt cards + progress meters.
+008,OpenAI,008-openai-research-editorial-portal.html,https://openai.com/,network,yes,yes,yes,yes,Use when you want research editorial portal with node pulses + connector lines.
+009,Anthropic,009-anthropic-warm-editorial-intelligence.html,https://www.anthropic.com/,commerce,yes,yes,yes,yes,Use when you want warm editorial intelligence with product tiles + checkout motion.
+010,Stripe,010-stripe-gradient-infrastructure-mesh.html,https://stripe.com/,editorial,yes,yes,yes,yes,Use when you want gradient infrastructure mesh with reading progress + section reveals.
+011,Shopify,011-shopify-merchant-success-stage.html,https://www.shopify.com/,orbit,yes,yes,yes,yes,Use when you want merchant success stage with scroll reveal + orbit rings + floating nodes.
+012,GitHub,012-github-developer-lifecycle-universe.html,https://github.com/,mesh,yes,yes,yes,yes,Use when you want developer lifecycle universe with cursor glow + animated mesh backdrop.
+013,Vercel,013-vercel-black-white-ai-cloud-launchpad.html,https://vercel.com/,bento,yes,yes,yes,yes,Use when you want black-white AI cloud launchpad with staggered reveal + animated counters.
+014,Linear,014-linear-precision-dark-product-demo.html,https://linear.app/,console,yes,yes,yes,yes,Use when you want precision dark product demo with typing terminal + code cards.
+015,Figma,015-figma-collaborative-canvas-playground.html,https://www.figma.com/,poster,yes,yes,yes,yes,Use when you want collaborative canvas playground with oversized typography + marquee.
+016,Framer,016-framer-animated-site-gallery.html,https://www.framer.com/,search,yes,yes,yes,yes,Use when you want animated site gallery with prompt input + rotating suggestions.
+017,Webflow,017-webflow-visual-builder-platform-wall.html,https://www.webflow.com/,dashboard,yes,yes,yes,yes,Use when you want visual builder platform wall with tilt cards + progress meters.
+018,Airbnb,018-airbnb-experience-search-discovery.html,https://www.airbnb.com/,network,yes,yes,yes,yes,Use when you want experience/search discovery with node pulses + connector lines.
+019,Uber,019-uber-split-human-service-hero.html,https://www.uber.com/,commerce,yes,yes,yes,yes,Use when you want split human-service hero with product tiles + checkout motion.
+020,Spotify,020-spotify-bold-audio-culture-poster.html,https://www.spotify.com/,editorial,yes,yes,yes,yes,Use when you want bold audio culture poster with reading progress + section reveals.
+021,Netflix,021-netflix-cinematic-content-wall.html,https://www.netflix.com/,orbit,yes,yes,yes,yes,Use when you want cinematic content wall with scroll reveal + orbit rings + floating nodes.
+022,Adobe,022-adobe-creative-suite-collage.html,https://www.adobe.com/,mesh,yes,yes,yes,yes,Use when you want creative suite collage with cursor glow + animated mesh backdrop.
+023,Salesforce,023-salesforce-agentic-crm-cloud-stage.html,https://www.salesforce.com/,bento,yes,yes,yes,yes,Use when you want agentic CRM cloud stage with staggered reveal + animated counters.
+024,Oracle,024-oracle-enterprise-platform-grid.html,https://www.oracle.com/,console,yes,yes,yes,yes,Use when you want enterprise platform grid with typing terminal + code cards.
+025,IBM,025-ibm-consulting-plus-ai-authority.html,https://www.ibm.com/,poster,yes,yes,yes,yes,Use when you want consulting + AI authority with oversized typography + marquee.
+026,Cloudflare,026-cloudflare-agent-era-security-network.html,https://www.cloudflare.com/,search,yes,yes,yes,yes,Use when you want agent-era security network with prompt input + rotating suggestions.
+027,Slack,027-slack-people-plus-ai-collaboration.html,https://slack.com/,dashboard,yes,yes,yes,yes,Use when you want people + AI collaboration with tilt cards + progress meters.
+028,Asana,028-asana-project-clarity-dashboard.html,https://asana.com/,network,yes,yes,yes,yes,Use when you want project clarity dashboard with node pulses + connector lines.
+029,Atlassian,029-atlassian-product-ecosystem-launcher.html,https://www.atlassian.com/,commerce,yes,yes,yes,yes,Use when you want product ecosystem launcher with product tiles + checkout motion.
+030,Dropbox,030-dropbox-file-collaboration-gallery.html,https://www.dropbox.com/,editorial,yes,yes,yes,yes,Use when you want file collaboration gallery with reading progress + section reveals.
+031,Canva,031-canva-template-universe.html,https://www.canva.com/,orbit,yes,yes,yes,yes,Use when you want template universe with scroll reveal + orbit rings + floating nodes.
+032,Duolingo,032-duolingo-playful-learning-mascot-stage.html,https://www.duolingo.com/,mesh,yes,yes,yes,yes,Use when you want playful learning mascot stage with cursor glow + animated mesh backdrop.
+033,Roblox,033-roblox-creator-world-portal.html,https://www.roblox.com/,bento,yes,yes,yes,yes,Use when you want creator-world portal with staggered reveal + animated counters.
+034,Discord,034-discord-playful-community-motion.html,https://discord.com/,console,yes,yes,yes,yes,Use when you want playful community motion with typing terminal + code cards.
+035,Zoom,035-zoom-unified-communications-hub.html,https://www.zoom.com/,poster,yes,yes,yes,yes,Use when you want unified communications hub with oversized typography + marquee.
+036,MongoDB,036-mongodb-developer-data-platform.html,https://www.mongodb.com/,search,yes,yes,yes,yes,Use when you want developer data platform with prompt input + rotating suggestions.
+037,Databricks,037-databricks-lakehouse-intelligence-console.html,https://www.databricks.com/,dashboard,yes,yes,yes,yes,Use when you want lakehouse intelligence console with tilt cards + progress meters.
+038,Snowflake,038-snowflake-data-cloud-landscape.html,https://www.snowflake.com/,network,yes,yes,yes,yes,Use when you want data cloud landscape with node pulses + connector lines.
+039,Palantir,039-palantir-mission-command-platform.html,https://www.palantir.com/,commerce,yes,yes,yes,yes,Use when you want mission command platform with product tiles + checkout motion.
+040,Datadog,040-datadog-monitoring-command-center.html,https://www.datadoghq.com/,editorial,yes,yes,yes,yes,Use when you want monitoring command center with reading progress + section reveals.
+041,Elastic,041-elastic-search-intelligence-surface.html,https://www.elastic.co/,orbit,yes,yes,yes,yes,Use when you want search intelligence surface with scroll reveal + orbit rings + floating nodes.
+042,Docker,042-docker-container-workflow-lane.html,https://www.docker.com/,mesh,yes,yes,yes,yes,Use when you want container workflow lane with cursor glow + animated mesh backdrop.
+043,DigitalOcean,043-digitalocean-startup-cloud-launchpad.html,https://www.digitalocean.com/,bento,yes,yes,yes,yes,Use when you want startup cloud launchpad with staggered reveal + animated counters.
+044,Railway,044-railway-deployment-railway-timeline.html,https://www.railway.com/,console,yes,yes,yes,yes,Use when you want deployment railway timeline with typing terminal + code cards.
+045,Supabase,045-supabase-backend-primitives-grid.html,https://supabase.com/,poster,yes,yes,yes,yes,Use when you want backend primitives grid with oversized typography + marquee.
+046,PlanetScale,046-planetscale-database-scale-runway.html,https://planetscale.com/,search,yes,yes,yes,yes,Use when you want database scale runway with prompt input + rotating suggestions.
+047,Postman,047-postman-api-collaboration-cockpit.html,https://www.postman.com/,dashboard,yes,yes,yes,yes,Use when you want API collaboration cockpit with tilt cards + progress meters.
+048,Sentry,048-sentry-debugging-observatory.html,https://sentry.io/,network,yes,yes,yes,yes,Use when you want debugging observatory with node pulses + connector lines.
+049,Twilio,049-twilio-programmable-communication-grid.html,https://www.twilio.com/,commerce,yes,yes,yes,yes,Use when you want programmable communication grid with product tiles + checkout motion.
+050,Zapier,050-zapier-automation-flow-canvas.html,https://zapier.com/,editorial,yes,yes,yes,yes,Use when you want automation flow canvas with reading progress + section reveals.
+051,Intercom,051-intercom-ai-support-agent-desk.html,https://www.intercom.com/,orbit,yes,yes,yes,yes,Use when you want AI support agent desk with scroll reveal + orbit rings + floating nodes.
+052,HubSpot,052-hubspot-growth-platform-dashboard.html,https://www.hubspot.com/,mesh,yes,yes,yes,yes,Use when you want growth platform dashboard with cursor glow + animated mesh backdrop.
+053,Mailchimp,053-mailchimp-brand-campaign-studio.html,https://mailchimp.com/,bento,yes,yes,yes,yes,Use when you want brand campaign studio with staggered reveal + animated counters.
+054,Wix,054-wix-ai-website-builder-stage.html,https://www.wix.com/,console,yes,yes,yes,yes,Use when you want AI website builder stage with typing terminal + code cards.
+055,Squarespace,055-squarespace-premium-portfolio-showroom.html,https://www.squarespace.com/,poster,yes,yes,yes,yes,Use when you want premium portfolio showroom with oversized typography + marquee.
+056,WordPress.com,056-wordpress-com-publishing-operating-system.html,https://wordpress.com/,search,yes,yes,yes,yes,Use when you want publishing operating system with prompt input + rotating suggestions.
+057,Notion,057-notion-all-in-one-workspace-canvas.html,https://www.notion.com/,dashboard,yes,yes,yes,yes,Use when you want all-in-one workspace canvas with tilt cards + progress meters.
+058,Miro,058-miro-ai-innovation-canvas.html,https://miro.com/,network,yes,yes,yes,yes,Use when you want AI innovation canvas with node pulses + connector lines.
+059,monday.com,059-monday-com-color-coded-work-os.html,https://monday.com/,commerce,yes,yes,yes,yes,Use when you want color-coded work OS with product tiles + checkout motion.
+060,Airtable,060-airtable-connected-workflow-database.html,https://www.airtable.com/,editorial,yes,yes,yes,yes,Use when you want connected workflow database with reading progress + section reveals.
+061,Coda,061-coda-doc-as-app-workspace.html,https://coda.io/,orbit,yes,yes,yes,yes,Use when you want doc-as-app workspace with scroll reveal + orbit rings + floating nodes.
+062,ClickUp,062-clickup-all-in-one-productivity-command-center.html,https://clickup.com/,mesh,yes,yes,yes,yes,Use when you want all-in-one productivity command center with cursor glow + animated mesh backdrop.
+063,Trello,063-trello-visual-board-first-productivity.html,https://trello.com/,bento,yes,yes,yes,yes,Use when you want visual board-first productivity with staggered reveal + animated counters.
+064,Basecamp,064-basecamp-calm-productivity-manifesto.html,https://basecamp.com/,console,yes,yes,yes,yes,Use when you want calm productivity manifesto with typing terminal + code cards.
+065,Todoist,065-todoist-minimal-task-capture-flow.html,https://todoist.com/,poster,yes,yes,yes,yes,Use when you want minimal task capture flow with oversized typography + marquee.
+066,Calendly,066-calendly-calendar-automation-hero.html,https://calendly.com/,search,yes,yes,yes,yes,Use when you want calendar automation hero with prompt input + rotating suggestions.
+067,Loom,067-loom-video-first-collaboration-stage.html,https://www.loom.com/,dashboard,yes,yes,yes,yes,Use when you want video-first collaboration stage with tilt cards + progress meters.
+068,Typeform,068-typeform-conversational-form-experience.html,https://www.typeform.com/,network,yes,yes,yes,yes,Use when you want conversational form experience with node pulses + connector lines.
+069,Grammarly,069-grammarly-ai-writing-assistant-surface.html,https://www.grammarly.com/,commerce,yes,yes,yes,yes,Use when you want AI writing assistant surface with product tiles + checkout motion.
+070,Mistral AI,070-mistral-ai-sovereign-ai-model-platform.html,https://mistral.ai/,editorial,yes,yes,yes,yes,Use when you want sovereign AI model platform with reading progress + section reveals.
+071,Perplexity,071-perplexity-answer-engine-search-first-homepage.html,https://www.perplexity.ai/,orbit,yes,yes,yes,yes,Use when you want answer engine search-first homepage with scroll reveal + orbit rings + floating nodes.
+072,Cohere,072-cohere-enterprise-ai-platform-portal.html,https://cohere.com/,mesh,yes,yes,yes,yes,Use when you want enterprise AI platform portal with cursor glow + animated mesh backdrop.
+073,Hugging Face,073-hugging-face-model-community-marketplace.html,https://huggingface.co/,bento,yes,yes,yes,yes,Use when you want model community marketplace with staggered reveal + animated counters.
+074,Replicate,074-replicate-api-model-playground.html,https://replicate.com/,console,yes,yes,yes,yes,Use when you want API model playground with typing terminal + code cards.
+075,Cursor,075-cursor-ai-native-editor-hero.html,https://www.cursor.com/,poster,yes,yes,yes,yes,Use when you want AI-native editor hero with oversized typography + marquee.
+076,Replit,076-replit-browser-ide-creation-surface.html,https://replit.com/,search,yes,yes,yes,yes,Use when you want browser IDE creation surface with prompt input + rotating suggestions.
+077,CodeSandbox,077-codesandbox-sandboxed-prototyping-dashboard.html,https://codesandbox.io/,dashboard,yes,yes,yes,yes,Use when you want sandboxed prototyping dashboard with tilt cards + progress meters.
+078,StackBlitz,078-stackblitz-instant-web-development-console.html,https://stackblitz.com/,network,yes,yes,yes,yes,Use when you want instant web development console with node pulses + connector lines.
+079,Netlify,079-netlify-composable-web-deployment-hub.html,https://www.netlify.com/,commerce,yes,yes,yes,yes,Use when you want composable web deployment hub with product tiles + checkout motion.
+080,Render,080-render-simple-cloud-service-launcher.html,https://render.com/,editorial,yes,yes,yes,yes,Use when you want simple cloud service launcher with reading progress + section reveals.
+081,Fly.io,081-fly-io-global-app-deployment-map.html,https://fly.io/,orbit,yes,yes,yes,yes,Use when you want global app deployment map with scroll reveal + orbit rings + floating nodes.
+082,Heroku,082-heroku-classic-app-platform-flow.html,https://www.heroku.com/,mesh,yes,yes,yes,yes,Use when you want classic app platform flow with cursor glow + animated mesh backdrop.
+083,AWS,083-aws-enterprise-cloud-service-universe.html,https://aws.amazon.com/,bento,yes,yes,yes,yes,Use when you want enterprise cloud service universe with staggered reveal + animated counters.
+084,Microsoft Azure,084-microsoft-azure-ai-cloud-solution-matrix.html,https://azure.microsoft.com/,console,yes,yes,yes,yes,Use when you want AI cloud solution matrix with typing terminal + code cards.
+085,Google Cloud,085-google-cloud-data-plus-ai-cloud-launchpad.html,https://cloud.google.com/,poster,yes,yes,yes,yes,Use when you want data + AI cloud launchpad with oversized typography + marquee.
+086,Kubernetes,086-kubernetes-open-source-technical-portal.html,https://kubernetes.io/,search,yes,yes,yes,yes,Use when you want open-source technical portal with prompt input + rotating suggestions.
+087,HashiCorp,087-hashicorp-infrastructure-lifecycle-operating-model.html,https://www.hashicorp.com/,dashboard,yes,yes,yes,yes,Use when you want infrastructure lifecycle operating model with tilt cards + progress meters.
+088,GitLab,088-gitlab-single-application-devsecops-flow.html,https://about.gitlab.com/,network,yes,yes,yes,yes,Use when you want single application DevSecOps flow with node pulses + connector lines.
+089,Bitbucket,089-bitbucket-code-collaboration-plus-ci-hub.html,https://bitbucket.org/,commerce,yes,yes,yes,yes,Use when you want code collaboration + CI hub with product tiles + checkout motion.
+090,1Password,090-1password-trust-first-security-product-hero.html,https://1password.com/,editorial,yes,yes,yes,yes,Use when you want trust-first security product hero with reading progress + section reveals.
+091,Okta,091-okta-identity-cloud-authority.html,https://www.okta.com/,orbit,yes,yes,yes,yes,Use when you want identity cloud authority with scroll reveal + orbit rings + floating nodes.
+092,Auth0,092-auth0-developer-identity-building-blocks.html,https://auth0.com/,mesh,yes,yes,yes,yes,Use when you want developer identity building blocks with cursor glow + animated mesh backdrop.
+093,Clerk,093-clerk-drop-in-auth-component-showcase.html,https://clerk.com/,bento,yes,yes,yes,yes,Use when you want drop-in auth component showcase with staggered reveal + animated counters.
+094,Vanta,094-vanta-compliance-dashboard-hero.html,https://www.vanta.com/,console,yes,yes,yes,yes,Use when you want compliance dashboard hero with typing terminal + code cards.
+095,Wiz,095-wiz-cloud-security-graph-command-center.html,https://www.wiz.io/,poster,yes,yes,yes,yes,Use when you want cloud security graph command center with oversized typography + marquee.
+096,CrowdStrike,096-crowdstrike-threat-intelligence-command-stage.html,https://www.crowdstrike.com/,search,yes,yes,yes,yes,Use when you want threat intelligence command stage with prompt input + rotating suggestions.
+097,Palo Alto Networks,097-palo-alto-networks-platform-security-authority.html,https://www.paloaltonetworks.com/,dashboard,yes,yes,yes,yes,Use when you want platform security authority with tilt cards + progress meters.
+098,Snyk,098-snyk-developer-first-security-workflow.html,https://snyk.io/,network,yes,yes,yes,yes,Use when you want developer-first security workflow with node pulses + connector lines.
+099,Semgrep,099-semgrep-static-analysis-developer-surface.html,https://semgrep.dev/,commerce,yes,yes,yes,yes,Use when you want static analysis developer surface with product tiles + checkout motion.
+100,Confluent,100-confluent-real-time-data-stream-platform.html,https://www.confluent.io/,editorial,yes,yes,yes,yes,Use when you want real-time data stream platform with reading progress + section reveals.
+101,Redis,101-redis-fast-data-layer-hero.html,https://redis.io/,orbit,yes,yes,yes,yes,Use when you want fast data layer hero with scroll reveal + orbit rings + floating nodes.
+102,Neo4j,102-neo4j-knowledge-graph-visual-stage.html,https://neo4j.com/,mesh,yes,yes,yes,yes,Use when you want knowledge graph visual stage with cursor glow + animated mesh backdrop.
+103,Pinecone,103-pinecone-vector-search-infrastructure.html,https://www.pinecone.io/,bento,yes,yes,yes,yes,Use when you want vector search infrastructure with staggered reveal + animated counters.
+104,Weaviate,104-weaviate-ai-native-database-explorer.html,https://weaviate.io/,console,yes,yes,yes,yes,Use when you want AI-native database explorer with typing terminal + code cards.
+105,Zilliz,105-zilliz-managed-vector-database-platform.html,https://zilliz.com/,poster,yes,yes,yes,yes,Use when you want managed vector database platform with oversized typography + marquee.
+106,Qdrant,106-qdrant-high-performance-vector-search.html,https://qdrant.tech/,search,yes,yes,yes,yes,Use when you want high-performance vector search with prompt input + rotating suggestions.
+107,Algolia,107-algolia-search-and-discovery-command-center.html,https://www.algolia.com/,dashboard,yes,yes,yes,yes,Use when you want search and discovery command center with tilt cards + progress meters.
+108,Vectara,108-vectara-enterprise-rag-answer-surface.html,https://www.vectara.com/,network,yes,yes,yes,yes,Use when you want enterprise RAG answer surface with node pulses + connector lines.
+109,Runway,109-runway-creative-ai-video-studio.html,https://runwayml.com/,commerce,yes,yes,yes,yes,Use when you want creative AI video studio with product tiles + checkout motion.
+110,ElevenLabs,110-elevenlabs-voice-ai-audio-studio.html,https://elevenlabs.io/,editorial,yes,yes,yes,yes,Use when you want voice AI audio studio with reading progress + section reveals.
+111,Synthesia,111-synthesia-business-video-generation-stage.html,https://www.synthesia.io/,orbit,yes,yes,yes,yes,Use when you want business video generation stage with scroll reveal + orbit rings + floating nodes.
+112,Midjourney,112-midjourney-visual-imagination-gallery.html,https://www.midjourney.com/,mesh,yes,yes,yes,yes,Use when you want visual imagination gallery with cursor glow + animated mesh backdrop.
+113,Leonardo AI,113-leonardo-ai-creative-production-dashboard.html,https://leonardo.ai/,bento,yes,yes,yes,yes,Use when you want creative production dashboard with staggered reveal + animated counters.
+114,Descript,114-descript-text-based-media-editor.html,https://www.descript.com/,console,yes,yes,yes,yes,Use when you want text-based media editor with typing terminal + code cards.
+115,Jasper,115-jasper-brand-ai-marketing-workspace.html,https://www.jasper.ai/,poster,yes,yes,yes,yes,Use when you want brand AI marketing workspace with oversized typography + marquee.
+116,Character.AI,116-character-ai-character-conversation-portal.html,https://character.ai/,search,yes,yes,yes,yes,Use when you want character conversation portal with prompt input + rotating suggestions.
+117,Glean,117-glean-workplace-ai-search-homepage.html,https://www.glean.com/,dashboard,yes,yes,yes,yes,Use when you want workplace AI search homepage with tilt cards + progress meters.
+118,Harvey,118-harvey-professional-ai-assistant-portal.html,https://www.harvey.ai/,network,yes,yes,yes,yes,Use when you want professional AI assistant portal with node pulses + connector lines.
+119,Scale AI,119-scale-ai-ai-data-engine-authority.html,https://scale.com/,commerce,yes,yes,yes,yes,Use when you want AI data engine authority with product tiles + checkout motion.
+120,DeepL,120-deepl-language-intelligence-workspace.html,https://www.deepl.com/,editorial,yes,yes,yes,yes,Use when you want language intelligence workspace with reading progress + section reveals.
+121,PayPal,121-paypal-consumer-plus-merchant-payment-hub.html,https://www.paypal.com/,orbit,yes,yes,yes,yes,Use when you want consumer + merchant payment hub with scroll reveal + orbit rings + floating nodes.
+122,Square,122-square-local-business-operating-system.html,https://squareup.com/,mesh,yes,yes,yes,yes,Use when you want local business operating system with cursor glow + animated mesh backdrop.
+123,Wise,123-wise-transparent-global-money-movement.html,https://wise.com/,bento,yes,yes,yes,yes,Use when you want transparent global money movement with staggered reveal + animated counters.
+124,Revolut,124-revolut-super-app-finance-dashboard.html,https://www.revolut.com/,console,yes,yes,yes,yes,Use when you want super-app finance dashboard with typing terminal + code cards.
+125,Coinbase,125-coinbase-crypto-finance-gateway.html,https://www.coinbase.com/,poster,yes,yes,yes,yes,Use when you want crypto finance gateway with oversized typography + marquee.
+126,Ramp,126-ramp-finance-automation-command-center.html,https://ramp.com/,search,yes,yes,yes,yes,Use when you want finance automation command center with prompt input + rotating suggestions.
+127,Brex,127-brex-corporate-finance-os.html,https://www.brex.com/,dashboard,yes,yes,yes,yes,Use when you want corporate finance OS with tilt cards + progress meters.
+128,Mercury,128-mercury-startup-banking-dashboard.html,https://mercury.com/,network,yes,yes,yes,yes,Use when you want startup banking dashboard with node pulses + connector lines.
+129,Zendesk,129-zendesk-support-platform-command-center.html,https://www.zendesk.com/,commerce,yes,yes,yes,yes,Use when you want support platform command center with product tiles + checkout motion.
+130,ServiceNow,130-servicenow-workflow-automation-platform.html,https://www.servicenow.com/,editorial,yes,yes,yes,yes,Use when you want workflow automation platform with reading progress + section reveals.
+131,Workday,131-workday-people-plus-finance-platform.html,https://www.workday.com/,orbit,yes,yes,yes,yes,Use when you want people + finance platform with scroll reveal + orbit rings + floating nodes.
+132,Rippling,132-rippling-employee-graph-operating-system.html,https://www.rippling.com/,mesh,yes,yes,yes,yes,Use when you want employee graph operating system with cursor glow + animated mesh backdrop.
+133,Deel,133-deel-global-team-operations-portal.html,https://www.deel.com/,bento,yes,yes,yes,yes,Use when you want global team operations portal with staggered reveal + animated counters.
+134,Remote,134-remote-international-hiring-platform.html,https://remote.com/,console,yes,yes,yes,yes,Use when you want international hiring platform with typing terminal + code cards.
+135,DocuSign,135-docusign-agreement-lifecycle-platform.html,https://www.docusign.com/,poster,yes,yes,yes,yes,Use when you want agreement lifecycle platform with oversized typography + marquee.
+136,Dribbble,136-dribbble-visual-portfolio-discovery-wall.html,https://dribbble.com/,search,yes,yes,yes,yes,Use when you want visual portfolio discovery wall with prompt input + rotating suggestions.
+137,Behance,137-behance-creative-showcase-gallery.html,https://www.behance.net/,dashboard,yes,yes,yes,yes,Use when you want creative showcase gallery with tilt cards + progress meters.
+138,Pinterest,138-pinterest-inspiration-discovery-feed.html,https://www.pinterest.com/,network,yes,yes,yes,yes,Use when you want inspiration discovery feed with node pulses + connector lines.
+139,Coursera,139-coursera-career-learning-marketplace.html,https://www.coursera.org/,commerce,yes,yes,yes,yes,Use when you want career learning marketplace with product tiles + checkout motion.
+140,Khan Academy,140-khan-academy-mission-led-learning-portal.html,https://www.khanacademy.org/,editorial,yes,yes,yes,yes,Use when you want mission-led learning portal with reading progress + section reveals.
+141,Udemy,141-udemy-skills-marketplace-homepage.html,https://www.udemy.com/,orbit,yes,yes,yes,yes,Use when you want skills marketplace homepage with scroll reveal + orbit rings + floating nodes.
+142,YouTube,142-youtube-content-discovery-homepage.html,https://www.youtube.com/,mesh,yes,yes,yes,yes,Use when you want content discovery homepage with cursor glow + animated mesh backdrop.
+143,TikTok,143-tiktok-vertical-video-culture-portal.html,https://www.tiktok.com/,bento,yes,yes,yes,yes,Use when you want vertical video culture portal with staggered reveal + animated counters.
+144,Reddit,144-reddit-community-conversation-gateway.html,https://www.reddit.com/,console,yes,yes,yes,yes,Use when you want community conversation gateway with typing terminal + code cards.
+145,X,145-x-real-time-conversation-portal.html,https://x.com/,poster,yes,yes,yes,yes,Use when you want real-time conversation portal with oversized typography + marquee.
+146,LinkedIn,146-linkedin-career-network-homepage.html,https://www.linkedin.com/,search,yes,yes,yes,yes,Use when you want career network homepage with prompt input + rotating suggestions.
+147,Medium,147-medium-editorial-publishing-gateway.html,https://medium.com/,dashboard,yes,yes,yes,yes,Use when you want editorial publishing gateway with tilt cards + progress meters.
+148,Plaid,148-plaid-fintech-api-infrastructure-page.html,https://plaid.com/,network,yes,yes,yes,yes,Use when you want fintech API infrastructure page with node pulses + connector lines.
+149,Segment,149-segment-customer-data-routing-hub.html,https://segment.com/,commerce,yes,yes,yes,yes,Use when you want customer data routing hub with product tiles + checkout motion.
+150,Amplitude,150-amplitude-product-intelligence-dashboard.html,https://amplitude.com/,editorial,yes,yes,yes,yes,Use when you want product intelligence dashboard with reading progress + section reveals.

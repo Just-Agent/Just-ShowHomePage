@@ -1,0 +1,9 @@
+{
+  "name": "Just-ShowHomePage 150",
+  "short_name": "JSH 150",
+  "description": "150 polished homepage effect replicas for Just-ShowHomePage.",
+  "start_url": "./src/index.html",
+  "display": "standalone",
+  "background_color": "#0b1020",
+  "theme_color": "#0b1020"
+}
